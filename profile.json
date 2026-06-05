@@ -1,0 +1,39 @@
+{
+  "name": "李蒙阳",
+  "title": "讲师、硕士生导师",
+  "institution": "天津师范大学 电子与通信工程学院 智能科学与技术系",
+  "birth_year": 1992,
+  "birth_month": 11,
+  "age": 33,
+  "phd_graduation": "2024-11",
+  "phd_institution": "天津大学",
+  "phd_direction": "深度学习与数据挖掘",
+  "research_directions": ["数据优化", "偏好优化（Direct Preference Optimization）", "具身智能"],
+  "papers": {
+    "ccf_a_for_application": 9,
+    "ccf_a_total": 11,
+    "top_journals_sci1": 4,
+    "key_venues": ["ICLR 2026", "ICML 2026", "ICML 2026", "CVPR 2026 Highlight", "AAAI 2026", "AAAI 2026", "TKDE", "TKDE", "IEEE TIP"],
+    "note": "申报材料只写近两年+已发表可检索的一作CCF-A共9篇"
+  },
+  "patents": {
+    "granted": 2,
+    "pending": 3
+  },
+  "memberships": ["CCF会员"],
+  "students": {
+    "masters_planned": 2
+  },
+  "applied_projects": [
+    {"name": "CCF-腾讯犀牛鸟基金2026", "deadline": "2026-06-15", "status": "submitted"},
+    {"name": "天津市自然科学基金青年项目2026", "deadline": "2026-06-02", "status": "submitted"},
+    {"name": "霍英东教育基金会青年教师基金2026", "period": "2026年4-5月", "status": "submitted"},
+    {"name": "国家自然科学基金青年项目2027", "period": "2026年底-2027年初", "status": "preparing"}
+  ],
+  "highlights": [
+    "CVPR 2026 Highlight（顶会亮点论文）",
+    "ICLR 2026 噪声偏好对齐元学习方法",
+    "抗对抗噪声白盒攻击准确率89.4%"
+  ],
+  "last_updated": "2026-06-05"
+}

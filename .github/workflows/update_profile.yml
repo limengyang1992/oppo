@@ -1,0 +1,52 @@
+name: 档案更新（Issue触发）
+
+on:
+  issues:
+    types: [labeled]
+
+jobs:
+  update:
+    if: github.event.label.name == 'profile-update'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install openai
+
+      - name: Update profile
+        run: python .github/scripts/update_profile.py
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated profile.json
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "👤 档案更新 via Issue #${{ github.event.issue.number }}"
+          file_pattern: profile.json
+          commit_user_name: "Opportunity Radar Bot"
+          commit_user_email: "bot@opportunity-radar.local"
+
+      - name: Trigger rescan
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: 'daily_scan.yml',
+              ref: 'main'
+            });

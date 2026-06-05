@@ -1,0 +1,42 @@
+name: 每日机会扫描
+
+on:
+  schedule:
+    - cron: '0 0 * * *'   # UTC 00:00 = 北京时间 08:00
+  push:
+    branches: [main]
+    paths:
+      - 'profile.json'
+      - 'config.json'
+  workflow_dispatch:       # 支持手动触发
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install openai
+
+      - name: Run scan
+        run: python .github/scripts/scan.py
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+
+      - name: Commit updated data.json
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "🔄 每日机会扫描 $(date +'%Y-%m-%d')"
+          file_pattern: data.json
+          commit_user_name: "Opportunity Radar Bot"
+          commit_user_email: "bot@opportunity-radar.local"

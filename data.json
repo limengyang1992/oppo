@@ -1,0 +1,496 @@
+{
+  "last_updated": "2026-06-05T08:00:00",
+  "next_scan": "2026-06-06T08:00:00",
+  "daily_summary": "距CCF青年科技奖截止仅38天，这是你当前最紧迫的任务。近期还需关注字节豆包和百度松果基金的开放公告（6月）。你的CCF-A论文积累和研究方向匹配度非常高，重点突破CCF青年科技奖和2-3个企业基金。",
+  "urgent_action": {
+    "title": "本周必须行动",
+    "content": "CCF青年科技奖（7月13日截止）：立即联系你的导师或CCF认识的理事/杰出会员，请求提名。你有9篇CCF-A一作，竞争力极强，错过今年要等一年。",
+    "days_remaining": 38,
+    "opportunity_id": "ccf-youth-award-2026"
+  },
+  "stats": {
+    "total_opportunities": 15,
+    "applied": 4,
+    "upcoming_6months": 7,
+    "urgent_7days": 1,
+    "total_potential_funding": "60-100万+"
+  },
+  "opportunities": [
+    {
+      "id": "ccf-youth-award-2026",
+      "name": "CCF青年科技奖2026",
+      "category": "award",
+      "category_label": "学术奖项",
+      "funder": "CCF（中国计算机学会）",
+      "amount": "荣誉证书 + 行业影响力",
+      "deadline": "2026-07-13",
+      "period": "每年7月截止",
+      "status": "urgent",
+      "priority": "high",
+      "match_score": 88,
+      "match_reasons": [
+        "CCF-A一作论文9篇，远超同龄竞争者平均水平",
+        "研究方向（偏好优化/LLM对齐）是当前AI最热门赛道",
+        "CCF会员资格，符合提名渠道要求"
+      ],
+      "gaps": [
+        "需要CCF理事或杰出会员提名，提名人尚未落实（最关键阻塞点）"
+      ],
+      "actions": [
+        "【本周】联系天津大学导师，请求推荐CCF理事提名人",
+        "【本周】整理2页代表作简介（以ICLR 2026和CVPR 2026 Highlight为核心）",
+        "【下周】确认提名人，完成申报材料"
+      ],
+      "requirements": {
+        "age": "40岁以下",
+        "publications": "CCF-A若干",
+        "nomination": "需要CCF理事或杰出会员提名"
+      },
+      "days_until": 38,
+      "timeline_start": "2026-06-01",
+      "timeline_end": "2026-07-13"
+    },
+    {
+      "id": "bytedance-doubao-2026",
+      "name": "字节跳动豆包大模型基金2026",
+      "category": "enterprise",
+      "category_label": "企业基金",
+      "funder": "字节跳动",
+      "amount": "待确认（预计10-20万）",
+      "deadline": "2026-06-30",
+      "period": "2026年6月",
+      "status": "upcoming",
+      "priority": "high",
+      "match_score": 92,
+      "match_reasons": [
+        "研究方向与豆包大模型高度契合（偏好优化、LLM对齐是大模型核心技术）",
+        "ICLR 2026「噪声偏好对齐」直接对应大模型RLHF痛点",
+        "字节跳动豆包团队重点攻关方向与你的DPO研究完全重叠"
+      ],
+      "gaps": [
+        "官方通知尚未发布，需持续关注CCF官网或字节学术合作页面"
+      ],
+      "actions": [
+        "【本周】关注CCF官网和字节跳动学术合作官网",
+        "【准备】提前准备研究方案（以DPO/偏好对齐为核心，500字研究问题陈述）"
+      ],
+      "requirements": {
+        "age": "不限",
+        "focus": "大模型相关研究"
+      },
+      "days_until": 25,
+      "timeline_start": "2026-06-01",
+      "timeline_end": "2026-06-30"
+    },
+    {
+      "id": "baidu-songuo-2026",
+      "name": "CCF-百度松果基金2026",
+      "category": "enterprise",
+      "category_label": "企业基金",
+      "funder": "百度",
+      "amount": "10-20万",
+      "deadline": "2026-07-15",
+      "period": "2026年6-7月",
+      "status": "upcoming",
+      "priority": "high",
+      "match_score": 82,
+      "match_reasons": [
+        "百度松果基金重点支持AI基础研究，与你的方向高度匹配",
+        "CCF会员身份符合申报资格",
+        "偏好优化研究与百度文心大模型技术路线相关"
+      ],
+      "gaps": [
+        "需要关注官方发布通知确认具体要求",
+        "竞争较激烈，需要突出研究独特性"
+      ],
+      "actions": [
+        "【本周】关注CCF官网松果基金专页",
+        "【6月底前】准备申报材料，突出ICLR 2026核心工作"
+      ],
+      "requirements": {
+        "age": "不限",
+        "ccf_member": true
+      },
+      "days_until": 40,
+      "timeline_start": "2026-06-10",
+      "timeline_end": "2026-07-15"
+    },
+    {
+      "id": "huawei-huyang-2026",
+      "name": "CCF-华为胡杨林基金2026",
+      "category": "enterprise",
+      "category_label": "企业基金",
+      "funder": "华为",
+      "amount": "10-20万",
+      "deadline": "2026-09-30",
+      "period": "2026年8-9月",
+      "status": "upcoming",
+      "priority": "medium",
+      "match_score": 79,
+      "match_reasons": [
+        "华为胡杨林支持基础AI研究，方向契合",
+        "CCF会员资格满足",
+        "具身智能方向与华为端侧AI战略相关"
+      ],
+      "gaps": [
+        "需关注华为具体支持的技术方向（每年有侧重点变化）"
+      ],
+      "actions": [
+        "【7月】关注CCF官网胡杨林基金通知",
+        "【7月】准备研究方案（考虑加入具身智能角度）"
+      ],
+      "requirements": {
+        "age": "不限",
+        "ccf_member": true
+      },
+      "days_until": 117,
+      "timeline_start": "2026-07-15",
+      "timeline_end": "2026-09-30"
+    },
+    {
+      "id": "wuwen-ai-award-2026",
+      "name": "吴文俊人工智能科学技术奖2026",
+      "category": "award",
+      "category_label": "学术奖项",
+      "funder": "中国人工智能学会（CAAI）",
+      "amount": "荣誉 + 行业认可",
+      "deadline": "2026-10-31",
+      "period": "每年8-10月申报",
+      "status": "upcoming",
+      "priority": "medium",
+      "match_score": 81,
+      "match_reasons": [
+        "研究方向（偏好优化/LLM对齐）非常符合CAAI评审口味",
+        "ICLR 2026、CVPR Highlight等成果已形成系统性工作",
+        "具身智能方向与CAAI战略方向高度契合"
+      ],
+      "gaps": [
+        "需要单位推荐或3名专家联合提名",
+        "青年科技奖类目竞争激烈，需要梳理成系统性贡献"
+      ],
+      "actions": [
+        "【8月前】整理代表性成果，形成「系统贡献」叙事",
+        "【8月】联系学院科研院了解单位推荐渠道"
+      ],
+      "requirements": {
+        "focus": "人工智能相关研究",
+        "nomination": "单位推荐或3名同行专家提名"
+      },
+      "days_until": 148,
+      "timeline_start": "2026-08-01",
+      "timeline_end": "2026-10-31"
+    },
+    {
+      "id": "tianjin-edu-fund-2026",
+      "name": "天津市教委科研计划项目2026",
+      "category": "government",
+      "category_label": "省部级基金",
+      "funder": "天津市教育委员会",
+      "amount": "5-8万",
+      "deadline": "2026-11-30",
+      "period": "每年10-11月",
+      "status": "upcoming",
+      "priority": "medium",
+      "match_score": 85,
+      "match_reasons": [
+        "天津师范大学讲师，完全符合申报资格",
+        "年龄33岁，满足≤40岁要求",
+        "AI方向是教委重点支持领域"
+      ],
+      "gaps": [
+        "需要联系学院科研院了解今年配额情况",
+        "与校内其他申报项目可能存在竞争"
+      ],
+      "actions": [
+        "【9月】联系天津师范大学科研院咨询今年通知",
+        "【10月】提交申报材料"
+      ],
+      "requirements": {
+        "age": "≤40岁",
+        "institution": "天津市高校在职教师"
+      },
+      "days_until": 178,
+      "timeline_start": "2026-10-01",
+      "timeline_end": "2026-11-30"
+    },
+    {
+      "id": "neurips-2026",
+      "name": "NeurIPS 2026 投稿",
+      "category": "paper",
+      "category_label": "论文投稿",
+      "funder": "NeurIPS基金会",
+      "amount": "学术影响力",
+      "deadline": "2026-05-28",
+      "period": "每年5月截止",
+      "status": "expired",
+      "priority": "low",
+      "match_score": 90,
+      "match_reasons": [
+        "偏好优化/数据优化方向是NeurIPS核心主题",
+        "已有多篇顶会成果，投稿经验丰富"
+      ],
+      "gaps": [
+        "2026年截止日期已过（5月28日）"
+      ],
+      "actions": [
+        "【现在】准备ICLR 2027投稿（预计9-10月开放）"
+      ],
+      "requirements": {},
+      "days_until": -8,
+      "timeline_start": "2026-05-01",
+      "timeline_end": "2026-05-28"
+    },
+    {
+      "id": "iclr-2027",
+      "name": "ICLR 2027 投稿",
+      "category": "paper",
+      "category_label": "论文投稿",
+      "funder": "ICLR",
+      "amount": "学术影响力",
+      "deadline": "2026-10-15",
+      "period": "每年9-10月截止",
+      "status": "upcoming",
+      "priority": "high",
+      "match_score": 93,
+      "match_reasons": [
+        "ICLR是偏好优化/LLM对齐最重要的顶会之一",
+        "已有ICLR 2026成果，审稿人认可度高",
+        "具备独立PI投稿能力（通讯作者身份）"
+      ],
+      "gaps": [
+        "需要在8月前完成实验，预留充足写作时间"
+      ],
+      "actions": [
+        "【现在】规划2-3个ICLR 2027候选课题",
+        "【暑假】完成核心实验"
+      ],
+      "requirements": {},
+      "days_until": 132,
+      "timeline_start": "2026-09-01",
+      "timeline_end": "2026-10-15"
+    },
+    {
+      "id": "aaai-2027",
+      "name": "AAAI 2027 投稿",
+      "category": "paper",
+      "category_label": "论文投稿",
+      "funder": "AAAI",
+      "amount": "学术影响力",
+      "deadline": "2026-08-15",
+      "period": "每年8月截止",
+      "status": "upcoming",
+      "priority": "medium",
+      "match_score": 88,
+      "match_reasons": [
+        "已有AAAI 2026×2成果，方向契合",
+        "偏好优化、具身智能都是AAAI热门主题"
+      ],
+      "gaps": [
+        "需要在7月前完成实验和初稿"
+      ],
+      "actions": [
+        "【6-7月】确定AAAI 2027投稿方向并开始实验"
+      ],
+      "requirements": {},
+      "days_until": 71,
+      "timeline_start": "2026-07-15",
+      "timeline_end": "2026-08-15"
+    },
+    {
+      "id": "ant-ccf-2027",
+      "name": "CCF-蚂蚁科研基金2027",
+      "category": "enterprise",
+      "category_label": "企业基金",
+      "funder": "蚂蚁集团",
+      "amount": "待确认",
+      "deadline": "2027-04-30",
+      "period": "2027年3-4月",
+      "status": "future",
+      "priority": "medium",
+      "match_score": 76,
+      "match_reasons": [
+        "蚂蚁关注金融AI、可信AI方向，与偏好对齐研究有交叉",
+        "CCF会员资格满足"
+      ],
+      "gaps": [
+        "距离申报窗口还有10个月，持续关注即可"
+      ],
+      "actions": [
+        "【2027年1月】设置提醒关注通知"
+      ],
+      "requirements": {
+        "ccf_member": true
+      },
+      "days_until": 329,
+      "timeline_start": "2027-03-01",
+      "timeline_end": "2027-04-30"
+    },
+    {
+      "id": "tianjin-nsf-general-2027",
+      "name": "天津市自然科学基金面上项目2027",
+      "category": "government",
+      "category_label": "省部级基金",
+      "funder": "天津市科学技术局",
+      "amount": "约10万",
+      "deadline": "2027-02-28",
+      "period": "每年1-2月",
+      "status": "future",
+      "priority": "high",
+      "match_score": 87,
+      "match_reasons": [
+        "33岁，满足≤55岁要求",
+        "天津师范大学在职，满足单位要求",
+        "有省级基金申报经验（2026年青年基金）"
+      ],
+      "gaps": [
+        "需要等2026年天津青年基金结题或有中期进展再申报面上",
+        "建议以2026青年基金为基础延伸"
+      ],
+      "actions": [
+        "【2026年12月】开始准备申报书"
+      ],
+      "requirements": {
+        "age": "≤55岁",
+        "institution": "天津市科研机构"
+      },
+      "days_until": 268,
+      "timeline_start": "2027-01-01",
+      "timeline_end": "2027-02-28"
+    },
+    {
+      "id": "tianjin-131-talent-2027",
+      "name": "天津市131创新型人才培养工程",
+      "category": "talent",
+      "category_label": "人才项目",
+      "funder": "天津市委组织部/人社局",
+      "amount": "分层次资助",
+      "deadline": "2027-06-30",
+      "period": "定期开放，建议2027年申报",
+      "status": "future",
+      "priority": "medium",
+      "match_score": 82,
+      "match_reasons": [
+        "33岁，满足≤40岁要求",
+        "天津师范大学在职，天津市高校",
+        "AI方向是131重点支持领域"
+      ],
+      "gaps": [
+        "需要学院推荐，提前沟通学院名额",
+        "副高职称会提高竞争力（建议2027年晋升副教授后申报）"
+      ],
+      "actions": [
+        "【2027年初】联系学院科研副院长了解推荐名额"
+      ],
+      "requirements": {
+        "age": "≤40岁",
+        "institution": "天津市在职人员"
+      },
+      "days_until": 390,
+      "timeline_start": "2027-03-01",
+      "timeline_end": "2027-06-30"
+    },
+    {
+      "id": "nsfc-youth-2027",
+      "name": "国家自然科学基金青年项目2027",
+      "category": "government",
+      "category_label": "国家级基金",
+      "funder": "国家自然科学基金委员会",
+      "amount": "约30万",
+      "deadline": "2027-03-20",
+      "period": "每年1-3月",
+      "status": "preparing",
+      "priority": "high",
+      "match_score": 91,
+      "match_reasons": [
+        "33岁（2027年申报时34岁），满足≤35岁要求",
+        "博士毕业不足5年，具备申报资格",
+        "CCF-A论文9篇，远超同类申报者"
+      ],
+      "gaps": [
+        "已在准备中，重点打磨研究方案的科学性和创新性",
+        "2027年申报是最后一次青年基金机会（2028年超龄35岁）"
+      ],
+      "actions": [
+        "【2026年下半年】完成申报书初稿",
+        "【2026年12月】请导师审阅修改"
+      ],
+      "requirements": {
+        "age": "≤35岁",
+        "phd": "博士学位"
+      },
+      "days_until": 288,
+      "timeline_start": "2027-01-01",
+      "timeline_end": "2027-03-20"
+    },
+    {
+      "id": "nsfc-general-2028",
+      "name": "国家自然科学基金面上项目2028",
+      "category": "government",
+      "category_label": "国家级基金",
+      "funder": "国家自然科学基金委员会",
+      "amount": "约55万",
+      "deadline": "2028-03-20",
+      "period": "每年1-3月，建议2028年首次申报",
+      "status": "future",
+      "priority": "high",
+      "match_score": 78,
+      "match_reasons": [
+        "面上无年龄限制",
+        "到2028年将有更充足的成果积累",
+        "以NSFC青年基金为基础延伸，逻辑连贯"
+      ],
+      "gaps": [
+        "需要在2027年形成独立PI成果体系（≥3篇独立通讯作者论文）",
+        "建议2027年晋升副教授后申报，竞争力更强"
+      ],
+      "actions": [
+        "【现在】开始规划面上项目的研究方向框架"
+      ],
+      "requirements": {
+        "age": "无限制",
+        "title": "建议副高以上"
+      },
+      "days_until": 653,
+      "timeline_start": "2028-01-01",
+      "timeline_end": "2028-03-20"
+    },
+    {
+      "id": "tianjin-outstanding-youth-2028",
+      "name": "天津市杰出青年科学基金2028",
+      "category": "talent",
+      "category_label": "人才项目",
+      "funder": "天津市科学技术局",
+      "amount": "约100万",
+      "deadline": "2028-06-30",
+      "period": "每年上半年，建议2028年首次冲击",
+      "status": "future",
+      "priority": "high",
+      "match_score": 70,
+      "match_reasons": [
+        "35岁（2028年申报时），满足≤40岁要求",
+        "届时论文积累将更充分",
+        "天津市在职教师"
+      ],
+      "gaps": [
+        "竞争激烈，需要副教授职称和更多省级以上基金积累",
+        "需要2026-2027年形成标志性成果"
+      ],
+      "actions": [
+        "【2026-2027】积累省部级基金和副教授职称",
+        "【2028年初】联系学院推荐"
+      ],
+      "requirements": {
+        "age": "≤40岁",
+        "title": "建议副高以上"
+      },
+      "days_until": 756,
+      "timeline_start": "2028-03-01",
+      "timeline_end": "2028-06-30"
+    }
+  ],
+  "radar_data": {
+    "categories": ["国家级基金", "省部级基金", "企业基金", "人才项目", "学术奖项", "论文投稿"],
+    "coverage": [45, 65, 80, 35, 72, 85],
+    "urgency": [60, 40, 90, 20, 88, 75]
+  }
+}
